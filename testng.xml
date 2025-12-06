@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Hollywood Suite" verbose="1" parallel="false">
+    <listeners>
+        <!-- Fully qualified listener class name used in code -->
+        <listener class-name="com.example.hollywood.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Functional Tests">
+        <classes>
+            <!-- If you used the single-file example, the class name will differ; adapt as needed -->
+            <class name="com.example.hollywood.tests.HollywoodAutomationTests"/>
+        </classes>
+    </test>
+</suite>
